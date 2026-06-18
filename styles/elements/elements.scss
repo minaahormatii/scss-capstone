@@ -27,7 +27,7 @@ body {
     z-index: 40;
     width: 100%;
     font-size: 13px;
-    font-weight: lighter;
+    font-weight: light;
 
     .elements-nav {
       background-color: white;
@@ -553,6 +553,7 @@ body {
     }
   }
   footer {
+    font-family: "Black Ops One", system-ui;
     a {
       &:hover {
         transition: 0.3s ease;

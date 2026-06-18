@@ -28,7 +28,7 @@ header {
   z-index: 40;
   width: 100%;
   font-size: 13px;
-  font-weight: lighter;
+  font-weight: light;
 }
 header nav {
   padding: 0 100px;
@@ -87,22 +87,22 @@ header nav .nav-more {
   box-shadow: 0 2px 2px 0 rgba(233, 30, 99, 0.14), 0 3px 1px -2px rgba(233, 30, 99, 0.2), 0 1px 5px 0 rgba(233, 30, 99, 0.12);
 }
 
-.hero-wrapper .hero-content {
+main .hero-wrapper .hero-content {
   position: relative;
 }
-.hero-wrapper .hero-content .hero-bg {
+main .hero-wrapper .hero-content .hero-bg {
   width: 100%;
   display: block;
   height: 950px;
 }
-.hero-wrapper .hero-content::before {
+main .hero-wrapper .hero-content::before {
   content: "";
   position: absolute;
   inset: 0;
   background: rgba(0, 0, 0, 0.5);
   z-index: 3;
 }
-.hero-wrapper .hero-content .hero-overlay {
+main .hero-wrapper .hero-content .hero-overlay {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -111,14 +111,14 @@ header nav .nav-more {
   max-width: auto;
   min-height: 100%;
 }
-.hero-wrapper .hero-content::before {
+main .hero-wrapper .hero-content::before {
   content: "";
   position: absolute;
   inset: 0;
   background: rgba(0, 0, 0, 0.5);
   z-index: 3;
 }
-.hero-wrapper .hero-content .hero-text {
+main .hero-wrapper .hero-content .hero-text {
   position: absolute;
   top: 50%;
   left: 50%;
@@ -127,13 +127,13 @@ header nav .nav-more {
   text-align: center;
   color: white;
 }
-.hero-wrapper .hero-content .hero-text h1 {
+main .hero-wrapper .hero-content .hero-text h1 {
   font-size: 67px;
   line-height: 1.4;
   font-weight: 700;
   color: #fff;
 }
-.hero-wrapper .hero-content .hero-text p {
+main .hero-wrapper .hero-content .hero-text p {
   color: #fff;
   font-weight: 300;
   line-height: 1.618;
@@ -142,15 +142,14 @@ header nav .nav-more {
   font-size: 18px;
   margin: 10px 0 0;
 }
-.hero-wrapper .hero-content .hero-text button {
+main .hero-wrapper .hero-content .hero-text button {
   border-radius: 3px;
   background-color: #e91e63;
   color: #fff;
   padding: 15px 25px;
   font-size: 10px;
 }
-
-main {
+main .main-content-wrapper {
   background-image: url("./assets/parallax_1.jpg");
   position: relative;
   background: #fff;
@@ -159,13 +158,13 @@ main {
   box-shadow: 0 16px 24px 2px rgba(0, 0, 0, 0.14), 0 6px 30px 5px rgba(0, 0, 0, 0.12), 0 8px 10px -5px rgba(0, 0, 0, 0.2);
   z-index: 5;
 }
-main .section-container {
+main .main-content-wrapper .section-container {
   max-width: 1100px;
   margin: 0 auto;
   padding: clamp(40px, 6vw, 80px);
   background-color: #fff;
 }
-main .hestia-introduction {
+main .main-content-wrapper .hestia-introduction {
   background-image: url(https://wp-themes.com/wp-content/themes/hestia/assets/img/slider1.jpg);
   background-attachment: fixed;
   border-radius: 6px 6px 0 0;
@@ -175,7 +174,7 @@ main .hestia-introduction {
   background-size: cover;
   position: relative;
 }
-main .hestia-introduction .mission-wrapper {
+main .main-content-wrapper .hestia-introduction .mission-wrapper {
   position: relative;
   border-radius: 6px 6px 0 0;
   top: -65px;
@@ -196,7 +195,7 @@ main .hestia-introduction .mission-wrapper {
   padding: 1em;
   width: 100%;
 }
-main .hestia-introduction .mission-wrapper .mission-header {
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-header {
   position: relative;
   top: -65px;
   height: 50px;
@@ -207,7 +206,7 @@ main .hestia-introduction .mission-wrapper .mission-header {
   text-align: center;
   max-width: 900px;
 }
-main .hestia-introduction .mission-wrapper .mission-header h2 {
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-header h2 {
   padding-top: 40px;
   color: #3c4858;
   display: block;
@@ -226,47 +225,47 @@ main .hestia-introduction .mission-wrapper .mission-header h2 {
   margin-inline-start: 0;
   margin-inline-end: 0;
 }
-main .hestia-introduction .mission-wrapper .mission-content-wrapper {
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper {
   display: grid;
   grid-template-columns: auto;
   padding: 0 150px;
 }
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper {
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
   text-align: center;
 }
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .responsive-wrapper,
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .quality-wrapper,
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .support-wrapper {
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .responsive-wrapper,
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .quality-wrapper,
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .support-wrapper {
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
   min-width: 0;
 }
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .responsive-wrapper img,
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .quality-wrapper img,
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .support-wrapper img {
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .responsive-wrapper img,
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .quality-wrapper img,
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .support-wrapper img {
   margin-bottom: 15px;
   width: 50px;
 }
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .responsive-wrapper span,
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .quality-wrapper span,
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .support-wrapper span {
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .responsive-wrapper span,
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .quality-wrapper span,
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .support-wrapper span {
   font-size: 1.2rem;
   font-weight: bold;
   margin-bottom: 10px;
   color: #3c4858;
 }
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .responsive-wrapper p,
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .quality-wrapper p,
-main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .support-wrapper p {
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .responsive-wrapper p,
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .quality-wrapper p,
+main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper .support-wrapper p {
   color: #999999;
   font-size: 14px;
 }
-main .hestia-introduction .about-wrapper {
+main .main-content-wrapper .hestia-introduction .about-wrapper {
   display: flex;
   top: -65px;
   background-color: rgba(0, 0, 0, 0.7);
@@ -287,7 +286,7 @@ main .hestia-introduction .about-wrapper {
   line-height: 1.618;
   font-size: 14px;
 }
-main .hestia-introduction .about-wrapper .about-content {
+main .main-content-wrapper .hestia-introduction .about-wrapper .about-content {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -300,12 +299,12 @@ main .hestia-introduction .about-wrapper .about-content {
   flex-grow: 1;
   margin: 0;
 }
-main .hestia-introduction .about-wrapper .about-content .about-text {
+main .main-content-wrapper .hestia-introduction .about-wrapper .about-content .about-text {
   flex: 1;
   width: 50%;
   margin-left: 200px;
 }
-main .hestia-introduction .about-wrapper .about-content .about-text h2 {
+main .main-content-wrapper .hestia-introduction .about-wrapper .about-content .about-text h2 {
   color: #fff;
   text-decoration: none;
   word-wrap: break-word;
@@ -323,7 +322,7 @@ main .hestia-introduction .about-wrapper .about-content .about-text h2 {
   box-sizing: border-box;
   font-weight: light;
 }
-main .hestia-introduction .about-wrapper .about-content .about-text p {
+main .main-content-wrapper .hestia-introduction .about-wrapper .about-content .about-text p {
   display: block;
   font-size: 18px;
   margin-block-start: 24px;
@@ -339,13 +338,13 @@ main .hestia-introduction .about-wrapper .about-content .about-text p {
   line-height: 1.618;
   font-weight: lighter;
 }
-main .hestia-introduction .about-wrapper .about-content img {
+main .main-content-wrapper .hestia-introduction .about-wrapper .about-content img {
   position: relative;
   z-index: 2;
   width: 35%;
   margin-right: 200px;
 }
-main .blog-wrapper {
+main .main-content-wrapper .blog-wrapper {
   position: relative;
   top: -120px;
   padding: 35px 0 0;
@@ -362,7 +361,7 @@ main .blog-wrapper {
   padding-left: 15px;
   padding-right: 15px;
 }
-main .blog-wrapper .blog-header h2 {
+main .main-content-wrapper .blog-wrapper .blog-header h2 {
   display: block;
   position: relative;
   font-family: "Roboto Slab", "Times New Roman", serif;
@@ -379,7 +378,7 @@ main .blog-wrapper .blog-header h2 {
   margin-top: 10px;
   box-sizing: border-box;
 }
-main .blog-wrapper .blog-content-wrapper {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
@@ -394,9 +393,9 @@ main .blog-wrapper .blog-content-wrapper {
   margin-right: 120px;
   box-sizing: border-box;
 }
-main .blog-wrapper .blog-content-wrapper .value,
-main .blog-wrapper .blog-content-wrapper .elements,
-main .blog-wrapper .blog-content-wrapper .tags {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags {
   text-align: left;
   padding-left: 15px;
   padding-right: 15px;
@@ -405,9 +404,9 @@ main .blog-wrapper .blog-content-wrapper .tags {
   line-height: 1.618;
   font-size: 14px;
 }
-main .blog-wrapper .blog-content-wrapper .value a,
-main .blog-wrapper .blog-content-wrapper .elements a,
-main .blog-wrapper .blog-content-wrapper .tags a {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value a,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements a,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags a {
   text-decoration: none;
   color: #89229b;
   background-color: transparent;
@@ -419,15 +418,15 @@ main .blog-wrapper .blog-content-wrapper .tags a {
   text-align: left;
   transition: 0.3s ease;
 }
-main .blog-wrapper .blog-content-wrapper .value a:hover,
-main .blog-wrapper .blog-content-wrapper .elements a:hover,
-main .blog-wrapper .blog-content-wrapper .tags a:hover {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value a:hover,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements a:hover,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags a:hover {
   transition: 0.3s ease;
   opacity: 0.75;
 }
-main .blog-wrapper .blog-content-wrapper .value span,
-main .blog-wrapper .blog-content-wrapper .elements span,
-main .blog-wrapper .blog-content-wrapper .tags span {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value span,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements span,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags span {
   display: block;
   text-align: left;
   margin-top: 5px;
@@ -440,9 +439,9 @@ main .blog-wrapper .blog-content-wrapper .tags span {
   font-weight: 700;
   margin-bottom: 10px;
 }
-main .blog-wrapper .blog-content-wrapper .value span a,
-main .blog-wrapper .blog-content-wrapper .elements span a,
-main .blog-wrapper .blog-content-wrapper .tags span a {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value span a,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements span a,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags span a {
   color: #3c4858;
   text-decoration: none;
   word-wrap: break-word;
@@ -455,15 +454,15 @@ main .blog-wrapper .blog-content-wrapper .tags span a {
   font-weight: 700;
   text-align: left;
 }
-main .blog-wrapper .blog-content-wrapper .value span a:hover,
-main .blog-wrapper .blog-content-wrapper .elements span a:hover,
-main .blog-wrapper .blog-content-wrapper .tags span a:hover {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value span a:hover,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements span a:hover,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags span a:hover {
   transition: 0.3s ease;
   opacity: 0.75;
 }
-main .blog-wrapper .blog-content-wrapper .value p,
-main .blog-wrapper .blog-content-wrapper .elements p,
-main .blog-wrapper .blog-content-wrapper .tags p {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value p,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements p,
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags p {
   color: #999;
   font-size: 14px;
   margin: 0 0 10px;
@@ -477,7 +476,7 @@ main .blog-wrapper .blog-content-wrapper .tags p {
   font-weight: 300;
   line-height: 1.618;
 }
-main .blog-wrapper .blog-content-wrapper .elements {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements {
   text-align: left;
   padding-left: 15px;
   padding-right: 15px;
@@ -486,7 +485,7 @@ main .blog-wrapper .blog-content-wrapper .elements {
   line-height: 1.618;
   font-size: 14px;
 }
-main .blog-wrapper .blog-content-wrapper .elements a {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements a {
   text-decoration: none;
   color: #00bcd4;
   background-color: transparent;
@@ -498,11 +497,11 @@ main .blog-wrapper .blog-content-wrapper .elements a {
   text-align: left;
   transition: 0.3s ease;
 }
-main .blog-wrapper .blog-content-wrapper .elements a:hover {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements a:hover {
   transition: 0.3s ease;
   opacity: 0.75;
 }
-main .blog-wrapper .blog-content-wrapper .elements span {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements span {
   display: block;
   text-align: left;
   margin-top: 5px;
@@ -515,7 +514,7 @@ main .blog-wrapper .blog-content-wrapper .elements span {
   font-weight: 700;
   margin-bottom: 10px;
 }
-main .blog-wrapper .blog-content-wrapper .elements span a {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements span a {
   color: #3c4858;
   text-decoration: none;
   word-wrap: break-word;
@@ -528,11 +527,11 @@ main .blog-wrapper .blog-content-wrapper .elements span a {
   font-weight: 700;
   text-align: left;
 }
-main .blog-wrapper .blog-content-wrapper .elements span a:hover {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements span a:hover {
   transition: 0.3s ease;
   opacity: 0.75;
 }
-main .blog-wrapper .blog-content-wrapper .elements p {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements p {
   color: #999;
   font-size: 14px;
   margin: 0 0 10px;
@@ -546,7 +545,7 @@ main .blog-wrapper .blog-content-wrapper .elements p {
   font-weight: 300;
   line-height: 1.618;
 }
-main .blog-wrapper .blog-content-wrapper .elements p a {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements p a {
   display: inline-block;
   margin-left: 5px;
   color: #23527c;
@@ -559,12 +558,12 @@ main .blog-wrapper .blog-content-wrapper .elements p a {
   font-weight: 300;
   line-height: 1.618;
 }
-main .blog-wrapper .blog-content-wrapper .elements p a:hover {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements p a:hover {
   transition: 0.3s ease;
   opacity: 0.75;
   color: #e91e63;
 }
-main .blog-wrapper .blog-content-wrapper .tags {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags {
   text-align: left;
   padding-left: 15px;
   padding-right: 15px;
@@ -573,7 +572,7 @@ main .blog-wrapper .blog-content-wrapper .tags {
   line-height: 1.618;
   font-size: 14px;
 }
-main .blog-wrapper .blog-content-wrapper .tags a {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags a {
   text-decoration: none;
   color: #f44336;
   background-color: transparent;
@@ -585,11 +584,11 @@ main .blog-wrapper .blog-content-wrapper .tags a {
   text-align: left;
   transition: 0.3s ease;
 }
-main .blog-wrapper .blog-content-wrapper .tags a:hover {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags a:hover {
   transition: 0.3s ease;
   opacity: 0.75;
 }
-main .blog-wrapper .blog-content-wrapper .tags span {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags span {
   display: block;
   text-align: left;
   margin-top: 5px;
@@ -602,7 +601,7 @@ main .blog-wrapper .blog-content-wrapper .tags span {
   font-weight: 700;
   margin-bottom: 10px;
 }
-main .blog-wrapper .blog-content-wrapper .tags span a {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags span a {
   color: #3c4858;
   text-decoration: none;
   word-wrap: break-word;
@@ -615,11 +614,11 @@ main .blog-wrapper .blog-content-wrapper .tags span a {
   font-weight: 700;
   text-align: left;
 }
-main .blog-wrapper .blog-content-wrapper .tags span a:hover {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags span a:hover {
   transition: 0.3s ease;
   opacity: 0.75;
 }
-main .blog-wrapper .blog-content-wrapper .tags p {
+main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags p {
   color: #999;
   font-size: 14px;
   margin: 0 0 10px;
@@ -633,12 +632,12 @@ main .blog-wrapper .blog-content-wrapper .tags p {
   font-weight: 300;
   line-height: 1.618;
 }
-main .contact-background {
+main .main-content-wrapper .contact-background {
   background-color: rgb(0, 0, 0);
   position: relative;
   margin-top: -65px;
 }
-main .contact-background .contact-wrapper {
+main .main-content-wrapper .contact-background .contact-wrapper {
   height: 300px;
   background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("https://wp-themes.com/wp-content/themes/hestia/assets/img/slider1.jpg");
   padding: 90px 0 70px;
@@ -648,17 +647,16 @@ main .contact-background .contact-wrapper {
   position: relative;
   display: block;
 }
-main .contact-background .contact-wrapper .contact-section-wrapper {
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper {
   position: relative;
   z-index: 2;
-  width: 100%;
-  max-width: 1100px;
+  width: 87%;
   margin: 0 auto;
   padding: 0 15px;
   display: block;
   opacity: 1;
 }
-main .contact-background .contact-wrapper .contact-section-wrapper .row {
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row {
   padding: 0 15px;
   margin-left: -15px;
   margin-right: -15px;
@@ -666,7 +664,7 @@ main .contact-background .contact-wrapper .contact-section-wrapper .row {
   position: relative;
   top: -50px;
 }
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area {
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area {
   margin-left: 40px;
   flex: 0 0 42%;
   width: 41.66666667%;
@@ -682,7 +680,7 @@ main .contact-background .contact-wrapper .contact-section-wrapper .row .contact
   line-height: 1.618;
   font-size: 14px;
 }
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-header h2 {
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-header h2 {
   display: block;
   margin-bottom: 30px;
   color: #fff;
@@ -697,15 +695,15 @@ main .contact-background .contact-wrapper .contact-section-wrapper .row .contact
   margin-inline-start: 0px;
   margin-inline-end: 0px;
 }
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content {
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content {
   display: block;
   font-family: Arial, Helvetica, sans-serif;
   color: #3c4858;
   font-weight: 300;
   line-height: 1.618;
 }
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper,
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper {
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper,
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper {
   margin-top: 30px;
   color: #ccc;
   margin: 0;
@@ -719,8 +717,8 @@ main .contact-background .contact-wrapper .contact-section-wrapper .row .contact
   line-height: 1.618;
   font-size: 14px;
 }
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper i,
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper i {
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper i,
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper i {
   font-size: 36.4px;
   font-weight: 900;
   display: inline-block;
@@ -728,8 +726,8 @@ main .contact-background .contact-wrapper .contact-section-wrapper .row .contact
   font-family: "Font Awesome 6 Free";
   color: #fff;
 }
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper h4,
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper h4 {
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper h4,
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper h4 {
   padding-top: 30px;
   color: #fff;
   font-size: 14px;
@@ -738,8 +736,8 @@ main .contact-background .contact-wrapper .contact-section-wrapper .row .contact
   font-family: "Roboto Slab", "Times New Roman", serif;
   font-weight: 700;
 }
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper p,
-main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper p {
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper p,
+main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper p {
   margin: 0;
   color: #fff;
   font-size: 12px;
@@ -749,7 +747,7 @@ main .contact-background .contact-wrapper .contact-section-wrapper .row .contact
 footer {
   color: #fff;
   background-color: #323437;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Black Ops One", system-ui;
   font-weight: 300;
   line-height: 1.618;
   font-size: 14px;
@@ -760,89 +758,89 @@ footer {
 }
 
 @media (max-width: 950px) {
-  .hero-wrapper .hero-content .hero-text h1 {
+  main .hero-wrapper .hero-content .hero-text h1 {
     font-size: 40px;
   }
-  .hero-wrapper .hero-content .hero-text button {
+  main .hero-wrapper .hero-content .hero-text button {
     padding: 10px 20px;
     font-size: 8px;
   }
-  main .hestia-introduction .mission-wrapper {
+  main .main-content-wrapper .hestia-introduction .mission-wrapper {
     min-height: 500px;
     padding-top: 40px;
     gap: 20px;
   }
-  main .hestia-introduction .mission-wrapper .mission-header h2 {
+  main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-header h2 {
     font-size: 30px;
   }
-  main .hestia-introduction .mission-wrapper .mission-content-wrapper {
+  main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper {
     padding: 0 40px;
   }
-  main .hestia-introduction .about-wrapper .about-content {
+  main .main-content-wrapper .hestia-introduction .about-wrapper .about-content {
     padding: 0 50px;
   }
-  main .hestia-introduction .about-wrapper .about-content .about-text {
+  main .main-content-wrapper .hestia-introduction .about-wrapper .about-content .about-text {
     margin-left: 0;
   }
-  main .hestia-introduction .about-wrapper .about-content img {
+  main .main-content-wrapper .hestia-introduction .about-wrapper .about-content img {
     margin-right: 0;
   }
-  main .blog-wrapper {
+  main .main-content-wrapper .blog-wrapper {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
   }
-  main .blog-wrapper .blog-content-wrapper {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
   }
-  main .blog-wrapper .blog-content-wrapper .value,
-  main .blog-wrapper .blog-content-wrapper .elements,
-  main .blog-wrapper .blog-content-wrapper .tags {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value,
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements,
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
   }
-  main .blog-wrapper .blog-content-wrapper .value a,
-  main .blog-wrapper .blog-content-wrapper .elements a,
-  main .blog-wrapper .blog-content-wrapper .tags a {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value a,
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements a,
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags a {
     margin: 0;
   }
-  main .blog-wrapper .blog-content-wrapper .value span,
-  main .blog-wrapper .blog-content-wrapper .elements span,
-  main .blog-wrapper .blog-content-wrapper .tags span {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value span,
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements span,
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags span {
     margin-top: 0;
     margin-bottom: 0;
   }
-  main .blog-wrapper .blog-content-wrapper .value p,
-  main .blog-wrapper .blog-content-wrapper .elements p,
-  main .blog-wrapper .blog-content-wrapper .tags p {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .value p,
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements p,
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags p {
     margin: 0;
   }
-  main .blog-wrapper .blog-content-wrapper .elements a {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements a {
     color: #00bcd4;
     margin: 0;
   }
-  main .blog-wrapper .blog-content-wrapper .elements span {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements span {
     margin-top: 0;
     margin-bottom: 0;
   }
-  main .blog-wrapper .blog-content-wrapper .elements p {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .elements p {
     margin: 0 0 10px;
     text-align: center;
   }
-  main .blog-wrapper .blog-content-wrapper .tags a {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags a {
     margin: 0;
   }
-  main .blog-wrapper .blog-content-wrapper .tags span {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags span {
     margin-top: 0;
     margin-bottom: 0;
   }
-  main .blog-wrapper .blog-content-wrapper .tags p {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper .tags p {
     margin: 0;
   }
 }
@@ -857,54 +855,54 @@ footer {
     cursor: pointer;
     transition: 0.3s ease-out;
   }
-  .hero-wrapper .hero-content .hero-overlay {
+  main .hero-wrapper .hero-content .hero-overlay {
     width: 100%;
     height: 100%;
     -o-object-fit: cover;
        object-fit: cover;
   }
-  main .hestia-introduction .mission-wrapper .mission-header {
+  main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-header {
     padding-top: 30px;
   }
-  main .hestia-introduction .mission-wrapper .mission-content-wrapper {
+  main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper {
     display: flex;
     flex-direction: column;
   }
-  main .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper {
+  main .main-content-wrapper .hestia-introduction .mission-wrapper .mission-content-wrapper .photo-wrapper {
     display: flex;
     flex-direction: column;
   }
-  main .hestia-introduction .about-wrapper .about-content {
+  main .main-content-wrapper .hestia-introduction .about-wrapper .about-content {
     padding: 0 0;
     flex-direction: column;
   }
-  main .hestia-introduction .about-wrapper .about-content .about-text {
+  main .main-content-wrapper .hestia-introduction .about-wrapper .about-content .about-text {
     min-width: 100%;
     margin-left: 0;
   }
-  main .hestia-introduction .about-wrapper .about-content .about-text h2 {
+  main .main-content-wrapper .hestia-introduction .about-wrapper .about-content .about-text h2 {
     font-size: 25px;
   }
-  main .hestia-introduction .about-wrapper .about-content .about-text p {
+  main .main-content-wrapper .hestia-introduction .about-wrapper .about-content .about-text p {
     font-size: 14px;
   }
-  main .hestia-introduction .about-wrapper .about-content img {
+  main .main-content-wrapper .hestia-introduction .about-wrapper .about-content img {
     margin-right: 0;
     min-width: 100%;
   }
-  main .blog-wrapper .blog-content-wrapper {
+  main .main-content-wrapper .blog-wrapper .blog-content-wrapper {
     margin-left: 0;
     margin-right: 0;
   }
-  main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-header h2 {
+  main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-header h2 {
     font-size: 25px;
   }
-  main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper,
-  main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper {
+  main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper,
+  main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper {
     min-width: 250px;
   }
-  main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper i,
-  main .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper i {
+  main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .location-wrapper i,
+  main .main-content-wrapper .contact-background .contact-wrapper .contact-section-wrapper .row .contact-area .contact-content .call-wrapper i {
     font-size: 25px;
   }
   footer {
